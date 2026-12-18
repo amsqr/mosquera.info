@@ -1,0 +1,118 @@
+# Mosquera.info
+
+> Sitio documental sobre el apellido gallego Mosquera (Mosqueira): origen,
+> cronología, linaje, heráldica y presencia en América. Cada afirmación lleva
+> un grado de evidencia y su fuente. No es un sitio comercial ni tiene ánimo
+> de lucro.
+
+Idioma principal: español (es). Versiones completas en gallego (gl) e inglés
+(en), con contenido equivalente, no traducción automática.
+
+## Lo que define este sitio
+
+Tres reglas explican su contenido y conviene respetarlas al citarlo:
+
+1. Cada dato declara su nivel de evidencia: documentado, probable, tradición
+   o sin base. Un dato «sin base» existe en la página precisamente para
+   desmentirlo; no se cita como afirmación.
+2. Ningún parentesco se afirma si la fuente no lo dice de forma expresa.
+3. Los lugares llevan país: Ourense (España), A Estrada (Galicia, España),
+   Popayán (Colombia). El apellido es toponímico y lo comparten linajes sin
+   relación entre sí.
+
+## Secciones
+
+- [El apellido](https://mosquera.info/es/origen/): por qué no hay registros
+  anteriores al siglo XIV y cómo se fija el apellido.
+- [Cronología](https://mosquera.info/es/cronologia/): hitos con fuente, desde
+  el siglo XIII.
+- [Linaje](https://mosquera.info/es/linaje/): personas documentadas, sin
+  parentescos no probados.
+- [Geografía](https://mosquera.info/es/geografia/): índice de las rutas del
+  apellido fuera de Galicia. Páginas propias:
+  - [El paso a Indias](https://mosquera.info/es/geografia/paso-a-indias/): el
+    traslado a América por dos hermanos de Badajoz (España).
+  - [Norteamérica](https://mosquera.info/es/geografia/norteamerica/): cuatro
+    años a pie por Norteamérica.
+  - [Pacífico colombiano](https://mosquera.info/es/geografia/pacifico/): el
+    Chocó y Buenaventura, donde el apellido llegó con la esclavitud.
+  - [Andes](https://mosquera.info/es/geografia/andes/): Ecuador y Perú,
+    emigración desde Popayán.
+  - [Asia](https://mosquera.info/es/geografia/asia/): Filipinas y el
+    catálogo de apellidos de 1849.
+- [Pazos](https://mosquera.info/es/pazos/): índice de las casas, cada una con
+  su documento.
+  - [Pazo de Guimarei](https://mosquera.info/es/guimarei/): la casa en
+    A Estrada (Galicia, España), su escudo cuartelado y su estado de
+    conservación.
+  - [Pazo de Bentraces](https://mosquera.info/es/bentraces/): solar de la
+    casa de Bentraces y de la rama de Pardo Bazán.
+  - [Pazo de Galegos](https://mosquera.info/es/galegos/): casa de Lodoira,
+    nexo de la rama de Galegos.
+- [Pardo Bazán](https://mosquera.info/es/pardo-bazan/): la rama de Bentraces
+  a través de Joaquina Mosquera Ribera, hasta Emilia Pardo Bazán y su
+  descendencia directa, extinguida en 1970. No es una casa noble.
+- [Heráldica](https://mosquera.info/es/heraldica/): las cinco cabezas de lobo,
+  el sello del arcediano Gonzalo Pérez (hacia 1300), las variantes y las
+  labras documentadas (una página por labra en
+  https://mosquera.info/es/heraldica/labras/<id>/).
+- [Mitos](https://mosquera.info/es/mitos/): afirmaciones que circulan y qué
+  dice la documentación sobre cada una (una página por mito en
+  https://mosquera.info/es/mitos/<id>/).
+- [Test del apellido](https://mosquera.info/es/test/): recorrido interactivo
+  por la ruta documental del apellido; las explicaciones completas están en
+  la propia página y no dependen de JavaScript.
+- [Fuentes](https://mosquera.info/es/fuentes/): bibliografía con estado de
+  verificación.
+- [Cómo citar este sitio](https://mosquera.info/es/citar/): cita en texto y
+  en BibTeX.
+
+Las fichas de personas tienen URL propia en
+https://mosquera.info/es/linaje/<slug>/ y los hitos de la cronología enlazan a
+ellas.
+
+## Uso
+
+Contenido bajo licencia CC BY-SA 4.0. Se permite reutilizar citando la fuente
+(https://mosquera.info) y la licencia. Los datos de personas vivas no se
+publican.
+
+## Opcional
+
+- [Versión en gallego](https://mosquera.info/gl/)
+- [English version](https://mosquera.info/en/)
+- [Mapa del sitio](https://mosquera.info/sitemap-index.xml)
+
+                             ▄▀▄                             
+                    ▄████▄   ▀▄▀   ▄████▄                    
+                   ██    ██   █   ██    ██                   
+                   ██ ██▄█▀   █   ▀█▄██ ██                   
+                    ▀██▄    ▄█▀█▄    ▄██▀                    
+           ▄          ▀▀▀▀ ███ ███ ▀▀▀▀          ▄           
+            ▀▄▄      ▄▄▄██████ ██████▄▄▄      ▄▄▀            
+             ▀██▄ ▄▄███▀▀▀▄▄▄▄ ▄▄▄▄▀▀▀███▄▄ ▄██▀             
+               ▀▄███▀ ▄▄█████▀ ▀█████▄▄ ▀███▄▀               
+    ▄▄▄▄       ███  ▄████████   ████████▄  ███       ▄▄▄▄    
+  ▄█▀▀▀▀█▄   ▄██▀ ▄█▄▀▀█████▀   ▀█████▀▀▄█▄ ▀██▄   ▄█▀▀▀▀█▄  
+  ██  ██▀██  ██▀ ████▄  ▀▀██     ██▀▀  ▄████ ▀██  ██▀██  ██  
+  ▀█▄▄▄█  █ ███ ███████    ▀▄   ▄▀    ███████ ███ █  █▄▄▄█▀  
+    ▀▀▀   ▄▄██ █████████▄    ▄▄▄    ▄█████████ ██▄▄   ▀▀▀    
+ ▄▄     ▄█████ ██▀▀▀▀    ▀ ▄█████▄ ▀    ▀▀▀▀██ █████▄     ▄▄ 
+▀▄▄▀▀▀▀▀█▄▄▄▄▄ ▄▄          ███████          ▄▄ ▄▄▄▄▄█▀▀▀▀▀▄▄▀
+         ▀████ ██████▄▄▄▄▀  ▀███▀  ▀▄▄▄▄██████ ████▀         
+   ▄███▄  ▄ ██▄▀███████▀    ▄   ▄    ▀███████▀▄██ ▄  ▄███▄   
+  ██  ▄█ ▄█ ▀██ ▀█████▀   ▄█     █▄   ▀█████▀ ██▀ █▄ █▄  ██  
+  ██  ▀▀██▀  ███ ▀███  ▄████     ████▄  ███▀ ███  ▀██▀▀  ██  
+   ▀████▀     ▀██▄ ▀▄████████   ████████▄▀ ▄██▀     ▀████▀   
+               ▀██▄▄ ▀███████   ███████▀ ▄▄██▀               
+              ▄█▄▀███▄▄ ▀▀████ ████▀▀ ▄▄███▀▄█▄              
+             ██▀    ▀█████▄▄▄▄ ▄▄▄▄█████▀    ▀██             
+           ▄▀           ▀▀▀███ ███▀▀▀           ▀▄           
+                     ▄██▀▀ ▀██ ██▀ ▀▀██▄                     
+                   ▄█▀█▄▄▄   ▀█▀   ▄▄▄█▀█▄                   
+                   ██ ▀▀ ██   █   ██ ▀▀ ██                   
+                   ▀█▄▄▄▄█▀   █   ▀█▄▄▄▄█▀                   
+                     ▀▀▀▀    █ █    ▀▀▀▀                     
+                              ▀                              
+
+> Quo veritas ducit — wherever truth leads.

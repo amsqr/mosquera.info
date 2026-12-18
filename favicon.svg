@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 260" role="img" aria-label="Mosquera.info">
+  <title>Mosquera.info</title>
+  <defs>
+    <clipPath id="campo">
+      <path d="M6,6 H214 V140 C214,200 170,235 110,254 C50,235 6,200 6,140 Z" />
+    </clipPath>
+  </defs>
+
+  <path d="M6,6 H214 V140 C214,200 170,235 110,254 C50,235 6,200 6,140 Z" fill="#f4f1ea" stroke="#1d3557" stroke-width="3" />
+
+  <g clip-path="url(#campo)">
+    <g transform="translate(110 105)">
+      <path d="M-16,-20 L-11,-34 L-5,-24 Z" fill="#1a1a1a" />
+      <path d="M16,-20 L11,-34 L5,-24 Z" fill="#1a1a1a" />
+      <path d="M0,-24 C14,-24 20,-14 20,-4 C20,6 14,16 0,20 C-14,16 -20,6 -20,-4 C-20,-14 -14,-24 0,-24 Z" fill="#1a1a1a" />
+      <path d="M-6,10 L6,10 L3,24 L-3,24 Z" fill="#1a1a1a" />
+      <circle cx="-7" cy="-6" r="2.6" fill="#f4f1ea" />
+      <circle cx="7" cy="-6" r="2.6" fill="#f4f1ea" />
+    </g>
+    <g transform="translate(62 72)">
+      <path d="M-16,-20 L-11,-34 L-5,-24 Z" fill="#1a1a1a" />
+      <path d="M16,-20 L11,-34 L5,-24 Z" fill="#1a1a1a" />
+      <path d="M0,-24 C14,-24 20,-14 20,-4 C20,6 14,16 0,20 C-14,16 -20,6 -20,-4 C-20,-14 -14,-24 0,-24 Z" fill="#1a1a1a" />
+      <path d="M-6,10 L6,10 L3,24 L-3,24 Z" fill="#1a1a1a" />
+      <circle cx="-7" cy="-6" r="2.6" fill="#f4f1ea" />
+      <circle cx="7" cy="-6" r="2.6" fill="#f4f1ea" />
+    </g>
+    <g transform="translate(158 72)">
+      <path d="M-16,-20 L-11,-34 L-5,-24 Z" fill="#1a1a1a" />
+      <path d="M16,-20 L11,-34 L5,-24 Z" fill="#1a1a1a" />
+      <path d="M0,-24 C14,-24 20,-14 20,-4 C20,6 14,16 0,20 C-14,16 -20,6 -20,-4 C-20,-14 -14,-24 0,-24 Z" fill="#1a1a1a" />
+      <path d="M-6,10 L6,10 L3,24 L-3,24 Z" fill="#1a1a1a" />
+      <circle cx="-7" cy="-6" r="2.6" fill="#f4f1ea" />
+      <circle cx="7" cy="-6" r="2.6" fill="#f4f1ea" />
+    </g>
+    <g transform="translate(62 168)">
+      <path d="M-16,-20 L-11,-34 L-5,-24 Z" fill="#1a1a1a" />
+      <path d="M16,-20 L11,-34 L5,-24 Z" fill="#1a1a1a" />
+      <path d="M0,-24 C14,-24 20,-14 20,-4 C20,6 14,16 0,20 C-14,16 -20,6 -20,-4 C-20,-14 -14,-24 0,-24 Z" fill="#1a1a1a" />
+      <path d="M-6,10 L6,10 L3,24 L-3,24 Z" fill="#1a1a1a" />
+      <circle cx="-7" cy="-6" r="2.6" fill="#f4f1ea" />
+      <circle cx="7" cy="-6" r="2.6" fill="#f4f1ea" />
+    </g>
+    <g transform="translate(158 168)">
+      <path d="M-16,-20 L-11,-34 L-5,-24 Z" fill="#1a1a1a" />
+      <path d="M16,-20 L11,-34 L5,-24 Z" fill="#1a1a1a" />
+      <path d="M0,-24 C14,-24 20,-14 20,-4 C20,6 14,16 0,20 C-14,16 -20,6 -20,-4 C-20,-14 -14,-24 0,-24 Z" fill="#1a1a1a" />
+      <path d="M-6,10 L6,10 L3,24 L-3,24 Z" fill="#1a1a1a" />
+      <circle cx="-7" cy="-6" r="2.6" fill="#f4f1ea" />
+      <circle cx="7" cy="-6" r="2.6" fill="#f4f1ea" />
+    </g>
+    <g fill="#a4161a" opacity="0.85">
+      <circle cx="110" cy="134" r="2.2" />
+      <circle cx="62" cy="101" r="1.8" />
+      <circle cx="158" cy="101" r="1.8" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Mapa del sitio, generado en cada compilación por @astrojs/sitemap.
+Sitemap: https://mosquera.info/sitemap-index.xml
